@@ -1,0 +1,38 @@
+TIFFIT — VEGETARIAN COLLEGE PROJECT
+
+1. Extract this ZIP into a NEW folder. Do not run inside the ZIP.
+2. In VS Code, open the tiffit folder containing package.json.
+3. Open Terminal > New Terminal and run:
+
+   npm install
+   npm run dev
+
+4. Open the Local URL printed in the terminal in Chrome.
+   Normally this is http://localhost:5173 .
+5. Keep the terminal running. Ctrl+C stops the server.
+
+Use Node.js 24 LTS. No API keys, paid plugins or .env file are needed.
+npm ci also works and uses the exact versions in package-lock.json.
+
+WHAT TO TRY
+- Scroll down the homepage: the bowl rotates and changes between oats,
+  chickpea salad and pesto pasta, followed by the campus menu.
+- Use the bowl buttons or Skip to menu link.
+- Menu filters: Italian, Oat & fruit bowls, Plant protein.
+- Sign in with the Student demo button to try orders and weekly plans.
+- Kitchen and Admin demo buttons show the remaining project screens.
+
+All food photographs and fonts are included locally. This is a frontend
+college demo: accounts/orders stay in the same browser; there is no real
+payment or shared server. Nutrition values are demonstration estimates.
+
+UPDATING AN OLD COPY
+The old non-vegetarian catalogue, carts and generated plans are replaced
+automatically. Existing accounts and historical orders are retained.
+If an installed PWA still shows the old design, close old localhost tabs,
+uninstall that old PWA and reopen the new terminal URL. A hard refresh
+(Ctrl+Shift+R) may also help. Do not clear site data unless you want to erase
+the saved demo orders and accounts.
+
+Checks: npm test | npm run build
+Photo sources: PHOTO-CREDITS.txt

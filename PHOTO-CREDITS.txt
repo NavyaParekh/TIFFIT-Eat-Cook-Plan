@@ -1,0 +1,95 @@
+REAL FOOD PHOTOGRAPHY
+Photographs downloaded locally; only crops/compression applied, no AI generation.
+Menu photographs illustrate the dish. Portions and nutrition are demonstration values.
+
+Unsplash photographs (Unsplash License: https://unsplash.com/license):
+
+berry-oats
+https://images.unsplash.com/photo-1517673400267-0251440c45dc
+
+chickpea-avocado
+https://images.unsplash.com/photo-1512621776951-a57141f2eefd
+
+pesto-farfalle
+https://images.unsplash.com/photo-1473093295043-cdd812d0e601
+
+roasted-chickpeas
+https://images.unsplash.com/photo-1515543904379-3d757afe72e4
+
+tomato-spaghetti
+https://images.unsplash.com/photo-1551892374-ecf8754cf8b0
+
+banana-berry-granola
+https://images.unsplash.com/photo-1494597564530-871f2b93ac55
+
+kiwi-smoothie
+https://images.unsplash.com/photo-1511909525232-61113c912358
+
+
+Wikimedia Commons photographs retain their original licences (cropped/converted to WebP):
+
+Chana_masala — Simon Law (sfllaw) from Montréal, QC, Canada · CC BY-SA 2.0
+
+https://commons.wikimedia.org/wiki/File:Chana_masala.jpg
+
+Khichdi — Rpande · CC BY-SA 4.0
+
+https://commons.wikimedia.org/wiki/File:Dall_Khichdi.jpg
+
+Paneer_tikka
+
+https://en.wikipedia.org/wiki/Paneer_tikka
+
+Rajma
+
+https://en.wikipedia.org/wiki/Rajma
+
+
+Visual research: https://www.cosmos.so/studio97/food-photography and Pinterest vegetarian bowl search. Those sites were reviewed for direction; no Cosmos or Pinterest image is bundled.
+
+
+RECIPE PHOTOGRAPHS — source publishers retain copyright. These are illustrative serving photographs, not photographs of the exact demo recipe. No AI generation was used.
+
+Recipe r1
+https://minimalistbaker.com/peanut-butter-overnight-oats/
+https://minimalistbaker.com/wp-content/uploads/2015/08/THE-BEST-AMAZING-Peanut-Butter-Overnight-Oats-Just-5-ingredients-5-minutes-prep-and-SO-delicious-vegan-recipe-glutenfree-meal-breakfast-oats-oatmeal-678x1024-1.jpg
+
+Recipe r3
+https://www.vegrecipesofindia.com/moong-sprouts-salad-recipe/
+https://i2.wp.com/www.vegrecipesofindia.com/wp-content/uploads/2013/04/moong-sprouts-salad.jpg
+
+Recipe r6
+https://www.indianhealthyrecipes.com/soya-chunks-curry-meal-maker-curry/
+https://www.indianhealthyrecipes.com/wp-content/uploads/2021/05/soya-chunks-curry-recipe.jpg
+
+Recipe r7
+https://www.indianhealthyrecipes.com/masala-oats-recipe/
+https://www.indianhealthyrecipes.com/wp-content/uploads/2023/06/masala-oats-recipe.jpg
+
+Recipe r8
+https://www.vegrecipesofindia.com/besan-cheela-recipe-besan-chilla/
+https://i2.wp.com/www.vegrecipesofindia.com/wp-content/uploads/2021/02/besan-chilla-1.jpg
+
+Recipe r14
+https://www.vegrecipesofindia.com/rajma-masala-recipe-restaurant-style/
+https://i2.wp.com/www.vegrecipesofindia.com/wp-content/uploads/2021/05/rajma-recipe-1.jpg
+
+Recipe r4
+https://totaste.com/recipe/peanut-butter-banana-sandwich/
+https://totaste.com/wp-content/uploads/2024/03/peanut-butter-banana-sandwich.jpeg
+
+Recipe r9
+https://www.indianhealthyrecipes.com/paneer-bhurji-recipe/
+https://www.indianhealthyrecipes.com/wp-content/uploads/2022/02/paneer-bhurji-recipe.jpg
+
+Recipe r12
+https://www.vegrecipesofindia.com/soya-keema/
+https://i2.wp.com/www.vegrecipesofindia.com/wp-content/uploads/2024/12/soya-keema-recipe.jpg
+
+Recipe r2
+https://jow.com/recipes/banana-honey-yogurt-bowl-9e1k0hjabswpltou0ts8
+https://static.jow.fr/1200x630/recipes/ckyIlytTZdPTqg.jpg
+
+Recipe r15
+https://minimalistbaker.com/scrambled-tofu-breakfast-burrito-30-minutes/
+https://minimalistbaker.com/wp-content/uploads/2017/05/30-minute-Vegan-BREAKFAST-BURRITO-Protein-packed-so-flavorful-and-EASY-to-make-vegan-breakfast-burrito-plantbased-recipe-delicious.jpg
